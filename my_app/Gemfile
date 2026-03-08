@@ -1,0 +1,41 @@
+source "https://rubygems.org"
+
+ruby "3.3.0"
+
+gem "rails", "~> 8.0.0"
+
+# Database
+gem "pg", "~> 1.5"
+
+# Web server
+gem "puma", ">= 6.0"
+
+# Hotwire
+gem "turbo-rails"
+gem "stimulus-rails"
+
+# JSON APIs
+gem "jbuilder"
+
+# Assets
+gem "propshaft"
+
+# Background jobs / caching / websockets
+gem "redis", ">= 5.0"
+
+# Performance
+gem "bootsnap", require: false
+
+group :development, :test do
+  gem "debug", platforms: [:mri]
+  gem "rspec-rails"
+end
+
+group :development do
+  gem "web-console"
+end
+
+group :test do
+  gem "capybara"
+  gem "selenium-webdriver"
+end
