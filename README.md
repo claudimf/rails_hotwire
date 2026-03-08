@@ -53,3 +53,6 @@ If you create files inside the Docker containers and need to access them locally
 ```bash
 sudo chown -R $USER:$USER .
 ```
+
+
+rails g scaffold Tweet body:text likes:integer retweets:integer

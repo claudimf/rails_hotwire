@@ -26,6 +26,8 @@ gem "redis", ">= 5.0"
 # Performance
 gem "bootsnap", require: false
 
+gem "importmap-rails"
+
 group :development, :test do
   gem "debug", platforms: [:mri]
   gem "rspec-rails"
