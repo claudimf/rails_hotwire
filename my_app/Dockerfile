@@ -16,8 +16,8 @@ COPY Gemfile Gemfile.lock ./
 RUN bundle install
 
 # Install JS deps
-# COPY package.json ./
-# RUN npm install
+COPY package.json ./
+RUN npm install
 
 # Copy app
 COPY . .
