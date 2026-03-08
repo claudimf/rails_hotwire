@@ -24,8 +24,8 @@ services:
       - ./my_app:/app
     environment:
       RAILS_ENV: development
-    # env_file:
-    #   - 'my_app/.env'
+    env_file:
+      - 'my_app/.env'
     command: bash -c "rm -f tmp/pids/server.pid && bundle exec rails db:create db:migrate && bundle exec rails server -b 0.0.0.0 -p 3000"
     networks:
       - my_network

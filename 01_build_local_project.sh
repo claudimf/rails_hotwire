@@ -16,7 +16,6 @@ echo "Images - done!"
 
 echo "App - starting..."
 docker compose up app -d
-docker compose up consumer -d
 docker logs --follow app
 
 # How to run:
